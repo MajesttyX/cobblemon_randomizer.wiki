@@ -10,7 +10,7 @@ Players begin with randomized starter choices, then use Challenge Tokens to unlo
 
 - [Overview](#overview)
 - [Requirements](#requirements)
-- [Core Gameplay Loop](#core-gameplay-loop)
+- [Gameplay](#gameplay)
 - [Rules](#rules)
   - [Starter Rules](#starter-rules)
   - [Challenge Token Rules](#challenge-token-rules)
@@ -89,7 +89,7 @@ Cobblemon 1.7.3
 
 ---
 
-## Core Gameplay Loop
+## Gameplay
 
 1. Start a new Cobblemon world or join a server.
 2. Open the starter selection screen.
