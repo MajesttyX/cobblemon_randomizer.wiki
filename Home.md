@@ -87,8 +87,6 @@ NeoForge
 Cobblemon 1.7.3
 ```
 
-Cobblemon is required. Cobblemon Randomizer does not include Cobblemon itself.
-
 ---
 
 ## Core Gameplay Loop
@@ -229,20 +227,6 @@ In survival:
 
 ---
 
-### Creative Mode
-
-Creative mode is useful for testing.
-
-In creative:
-
-- Challenge Tokens are not consumed.
-- The token may be renamed to reflect the assigned biome target unlock.
-- Core target unlock and journal tracking still work.
-
-Creative mode is not the intended challenge experience, but it is useful for testing or server setup.
-
----
-
 ### Hardcore Mode
 
 Hardcore mode adds the strictest version of the rules.
@@ -253,18 +237,6 @@ In Hardcore:
 - If the player has no usable Pokémon remaining, the Nuzlocke fails.
 - Failing the Nuzlocke triggers the normal Minecraft Hardcore death flow.
 - The world run ends through vanilla Hardcore behaviour.
-
----
-
-### Spectator Mode
-
-After a Hardcore Nuzlocke failure, the player may choose to spectate the world.
-
-When the player is in spectator mode:
-
-- Cobblemon Randomizer does not continue killing the player.
-- Nuzlocke failure enforcement is skipped.
-- The player can spectate normally.
 
 ---
 
@@ -305,19 +277,14 @@ The biome determines the target. The target can be caught anywhere, but only dur
 4. Read the chat message to see the unlocked target.
 5. Open the Challenge Journal to track the target.
 
-#### Survival behaviour
+The token is consumed when it successfully unlocks a new target.
 
-In survival mode, the token is consumed when it successfully unlocks a new target.
-
-#### Creative behaviour
-
-In creative mode, the token is not consumed.
 
 #### Recipe
 
 The Challenge Token recipe is included in the mod.
 
-Check the Minecraft recipe book, JEI/REI if installed, or inspect the recipe JSON in the mod files.
+It requires 3 Iron Ingots, 1 Paper, and 1 Apricorn of any colour.
 
 ---
 
@@ -342,7 +309,7 @@ The Challenge Journal tracks:
 
 The player receives a Challenge Journal after choosing their randomized starter.
 
-The journal can also be crafted using the included recipe.
+The journal can also be crafted using 1 Book, 1 Ink Sack, 1 Feather, and 1 Challenge Token. They can be placed in any configuration during crafting.
 
 #### How to use
 
@@ -351,7 +318,7 @@ The journal can also be crafted using the included recipe.
 3. Read the current run status and target sections.
 4. Reopen the journal to refresh it.
 
-The journal refreshes failed targets when opened, so targets that are ready to retry should move back into the correct section.
+The journal refreshes failed targets when opened, so targets that are ready to retry should move back into the correct section. (If the journal does not update, close and open it again.)
 
 ---
 
@@ -414,7 +381,7 @@ Shows a summary of the player’s current run, including:
 
 ## Commands
 
-Cobblemon Randomizer uses the main command `/cobblemonrandomizer` and the shorter alias `/crandomizer`.
+Cobblemon Randomizer uses `/cobblemonrandomizer`.
 
 ### Player Commands
 
@@ -423,11 +390,8 @@ These commands are available to normal players.
 | Command | Description |
 |---|---|
 | `/cobblemonrandomizer challenges` | Shows your recorded biome target unlocks and each target’s current status. |
-| `/crandomizer challenges` | Shortcut version of `/cobblemonrandomizer challenges`. |
 | `/cobblemonrandomizer run_status` | Shows your current Nuzlocke run state, usable Pokémon count, fallen Pokémon count, and target summary. |
-| `/crandomizer run_status` | Shortcut version of `/cobblemonrandomizer run_status`. |
 | `/cobblemonrandomizer refresh_retries` | Checks whether any of your failed targets are ready to become available again. |
-| `/crandomizer refresh_retries` | Shortcut version of `/cobblemonrandomizer refresh_retries`. |
 
 ---
 
@@ -438,23 +402,14 @@ These commands require operator/admin permission.
 | Command | Description |
 |---|---|
 | `/cobblemonrandomizer challenges <player>` | Shows another player’s recorded biome target unlocks and each target’s current status. |
-| `/crandomizer challenges <player>` | Shortcut version of `/cobblemonrandomizer challenges <player>`. |
 | `/cobblemonrandomizer run_status <player>` | Shows another player’s Nuzlocke run state, usable Pokémon count, fallen Pokémon count, and target summary. |
-| `/crandomizer run_status <player>` | Shortcut version of `/cobblemonrandomizer run_status <player>`. |
 | `/cobblemonrandomizer refresh_retries <player>` | Checks whether any failed targets are ready to become available again for the selected player. |
-| `/crandomizer refresh_retries <player>` | Shortcut version of `/cobblemonrandomizer refresh_retries <player>`. |
 | `/cobblemonrandomizer clear_challenges` | Clears your recorded biome target unlocks. |
-| `/crandomizer clear_challenges` | Shortcut version of `/cobblemonrandomizer clear_challenges`. |
 | `/cobblemonrandomizer clear_challenges <player>` | Clears the selected player’s recorded biome target unlocks. |
-| `/crandomizer clear_challenges <player>` | Shortcut version of `/cobblemonrandomizer clear_challenges <player>`. |
 | `/cobblemonrandomizer clear_deaths` | Clears your Nuzlocke death data and removes Pokémon-level death marks from your party and PC storage. |
-| `/crandomizer clear_deaths` | Shortcut version of `/cobblemonrandomizer clear_deaths`. |
 | `/cobblemonrandomizer clear_deaths <player>` | Clears the selected player’s Nuzlocke death data and removes Pokémon-level death marks from their party and PC storage. |
-| `/crandomizer clear_deaths <player>` | Shortcut version of `/cobblemonrandomizer clear_deaths <player>`. |
 | `/cobblemonrandomizer reset_run` | Resets your run by clearing biome target unlocks, Nuzlocke death data, and Pokémon-level death marks from party and PC storage. |
-| `/crandomizer reset_run` | Shortcut version of `/cobblemonrandomizer reset_run`. |
 | `/cobblemonrandomizer reset_run <player>` | Resets the selected player’s run by clearing biome target unlocks, Nuzlocke death data, and Pokémon-level death marks from party and PC storage. |
-| `/crandomizer reset_run <player>` | Shortcut version of `/cobblemonrandomizer reset_run <player>`. |
 
 ---
 
@@ -756,15 +711,6 @@ or for another player:
 
 This clears biome target unlocks, Nuzlocke death data, and Pokémon-level death marks from party and PC storage.
 
----
-
-### Hardcore keeps killing me after I spectate
-
-This should be fixed.
-
-When the player is in spectator mode, Cobblemon Randomizer skips failure enforcement.
-
-If this happens again, make sure you are using the latest release.
 
 ---
 
